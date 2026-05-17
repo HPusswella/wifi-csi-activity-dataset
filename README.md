@@ -1,2 +1,5 @@
-# wifi-csi-activity-dataset
-Dataset structure and labeled Wi-Fi CSI data for human activity recognition what are standing, walking, sitting, falling.
+# Wi-Fi CSI Activity Dataset
+
+Work in progress.
+
+Dataset collection and labeling are currently ongoing.
